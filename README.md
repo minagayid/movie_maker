@@ -1,5 +1,7 @@
 # movie_maker
 
+[Explore the workflow](#what-works-now) · [Get started](#quick-start) · [Review production limits](#viability-and-boundaries)
+
 `movie_maker` is a rights-aware production-orchestration scaffold for turning a novel, book, or story into an auditable movie package.
 
 It models the real production chain—producer, story editor, screenplay writer, director, script supervisor, casting/voice, cinematography, production design, motion graphics, sound/music, editorial, color, and quality assurance—then connects those departments through explicit scene and asset manifests.

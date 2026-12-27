@@ -6,6 +6,10 @@
 
 It models the real production chain—producer, story editor, screenplay writer, director, script supervisor, casting/voice, cinematography, production design, motion graphics, sound/music, editorial, color, and quality assurance—then connects those departments through explicit scene and asset manifests.
 
+![Movie Maker quick reference showing how to check a story manifest](docs/previews/quick-reference.jpg)
+
+*Quick reference · Save [the interactive guide](docs/previews/guide.html) and open it locally to copy the example. Follow the setup steps below first.*
+
 ## Validate the example story
 
 ```mermaid

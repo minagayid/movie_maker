@@ -1,10 +1,22 @@
-# movie_maker
+# Movie Maker
 
 [Explore the workflow](#what-works-now) · [Get started](#quick-start) · [Review production limits](#viability-and-boundaries)
 
 `movie_maker` is a rights-aware production-orchestration scaffold for turning a novel, book, or story into an auditable movie package.
 
 It models the real production chain—producer, story editor, screenplay writer, director, script supervisor, casting/voice, cinematography, production design, motion graphics, sound/music, editorial, color, and quality assurance—then connects those departments through explicit scene and asset manifests.
+
+## Validate the example story
+
+```mermaid
+flowchart LR
+    A["The Lantern"] --> B["Rights declaration"] --> C["Project manifest"]
+    C --> D["Validation"]
+    style A fill:#16324f,stroke:#16324f,color:#fff
+    style C fill:#d1fae5,stroke:#0f766e,color:#134e4a
+```
+
+Run the generation and validation commands below in order. Open `generated/the_lantern/project.json` and inspect the source and rights information. A valid project file is a production plan, not a rendered film.
 
 ## What works now
 
